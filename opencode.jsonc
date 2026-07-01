@@ -1,0 +1,49 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "Orchestrator",
+  "compaction": {
+    "auto": true,
+    "prune": true,
+    "model": "deepseek-v4-pro",
+    "variant": "max"
+  },
+  "plugin": [
+    "@tarquinen/opencode-dcp@latest"
+  ],
+  "agent": {
+    "build": {
+      "disable": true
+    },
+    "plan": {
+      "disable": true
+    },
+    "general": {
+      "disable": true
+    },
+    "explore": {
+      "disable": true
+    }
+  },
+  "mcp": {
+    "websearch": {
+      "type": "remote",
+      "url": "https://mcp.exa.ai/mcp?tools=web_search_exa",
+      "oauth": false
+    },
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "oauth": false
+    },
+    "grep_app": {
+      "type": "remote",
+      "url": "https://mcp.grep.app",
+      "oauth": false
+    }
+  },
+  "small_model": "deepseek-v3.2-latest",
+  "experimental": {
+    "disable_paste_summary": true
+  },
+  "lsp": false
+}
