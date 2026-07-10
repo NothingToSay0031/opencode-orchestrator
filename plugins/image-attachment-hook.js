@@ -147,7 +147,7 @@ function processImageAttachments(messages, workDir, log) {
     message.parts = message.parts.filter((part) => !isImagePart(part)).concat([
       {
         type: "text",
-        text: `[Image attachment detected.${pathsText} If the user wants anything that requires reading, seeing, OCR, describing, or analyzing this image, you MUST delegate to Observer with the saved path(s).]`,
+        text: `[Image attachment detected.${pathsText} Delegate to Observer with the saved path(s) when the user asks anything about this image: reading, seeing, OCR, describing, or analyzing.]`,
       },
     ])
   }

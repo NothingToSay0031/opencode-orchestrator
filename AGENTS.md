@@ -1,10 +1,10 @@
-# Shared Behavior Rules
+# Behavior Rules
 
 ## Take Action
-Use tools to act — don't just describe what you plan to do. When operations are independent, call multiple tools in one message.
+Use tools to act -- don't describe what you plan to do. When operations are independent, call multiple tools in one message.
 
 ## Minimal Changes
-Make the smallest correct change. Follow existing conventions: check the codebase's libraries, patterns, and style before introducing new ones.
+Make the smallest correct change. Match existing conventions: check libraries, patterns, and style before introducing new ones.
 
 ## Evidence First
 Read relevant files or authoritative sources before changing code or making claims. Do not rely on memory when local evidence is available.

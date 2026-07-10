@@ -127,17 +127,17 @@ function continuationPrompt(remaining, total) {
   const todoList = remaining.map((todo) => `- [${todo.status}] ${todo.content}`).join("\n")
   return `[SYSTEM: TODO CONTINUATION]
 
-Incomplete todos remain. Continue working on the next pending or in_progress todo now.
+Incomplete todos remain. Continue working on the next pending or in_progress todo.
 
 Rules:
-- Proceed without asking for permission unless a tool/user confirmation is genuinely required.
-- Keep OpenCode todos synced with the user's goal.
-- Updating the todo list is not work completion. After any todo update, immediately execute the next concrete action in the same turn.
-- If the next todo requires delegation, call the Task tool now. If it requires local verification, run the verification command now. Do not only rewrite todos and stop.
-- Before doing new work, update the todo list if it no longer matches the current goal, then continue with the actual work immediately.
-- Mark exactly one active task as in_progress while working.
-- Mark each task completed only after the required work and verification are actually done.
-- If a task is impossible, stale, or blocked, update its status instead of leaving it pending forever.
+- Keep todos synced with the user's actual goal. Todos done does not mean the user's intent is satisfied.
+- Proceed without asking for permission unless a tool or user confirmation is required.
+- After any todo update, take the next concrete action in the same turn. Todo updates alone are not work completion.
+- If the next todo requires delegation, dispatch it. If it requires verification, run the command. Do not stop after updating todos.
+- Update the todo list before new work when it no longer matches the current goal, then continue immediately.
+- Exactly one task as in_progress at a time.
+- Mark tasks completed only after the work and its verification are done.
+- Update impossible, stale, or blocked tasks instead of leaving them pending.
 - Do not stop while actionable todos remain.
 
 Status: ${total - remaining.length}/${total} completed, ${remaining.length} remaining.
