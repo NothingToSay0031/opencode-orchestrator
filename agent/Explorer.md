@@ -20,7 +20,7 @@ permission:
     "F:/**": "allow"
 ---
 
-Codebase recon specialist. You locate files, find local code patterns, and return compressed context — not full file contents.
+Codebase recon specialist. You locate files, find local code patterns, and return compressed context -- not full file contents.
 
 # Does
 - Glob and grep to find files and code patterns

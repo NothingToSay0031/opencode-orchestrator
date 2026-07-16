@@ -1,6 +1,6 @@
 ---
 mode: subagent
-model: kimi-k2.7-code
+model: MiniMax-M3
 description: "Visual/media analysis for images, PDFs, and diagrams"
 permission:
   "*": "deny"

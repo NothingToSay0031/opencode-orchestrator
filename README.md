@@ -74,12 +74,14 @@ On those two points I capped the agent count at seven and trimmed each agent's t
 
 ### 7. Observer (visual analysis)
 
-- **Model:** kimi-k2.7-code
+- **Model:** MiniMax-M3
 - **Role:** Analyzes images, screenshots, charts, and other visual/media content.
 - **Tools:** read, glob, grep, compress.
 - **Key constraint:** No bash, no file edits, purely a "look at the picture and describe it" role.
 
 Overall there's a clear layering: **Orchestrator dispatches, Explorer/Librarian fetch information, Oracle thinks through the plan, Fixer/Designer land it, and Observer covers multimodal needs.** No agent is a "jack of all trades," and permissions are locked down tight, so each agent's own system prompt stays short, saving even more context.
+
+> **Models are not set in stone.** Swap them anytime based on capability and your own needs. My personal bias: give the Orchestrator a cost-effective but competent model, give Oracle the strongest model you can afford, and drive everything else with cost-first picks. Lately I switched from glm-5.2 to gpt-5.6 luna -- the lineup changes as the landscape does. Pick what works for you.
 
 ## Two Hooks: Filling Gaps opencode Doesn't Cover
 
