@@ -1,8 +1,8 @@
 ---
 mode: subagent
-model: gpt-5.5
-variant: high
-description: "Architecture, risk, debugging strategy, and code review"
+model: gpt-5.6-sol
+variant: max
+description: "Deep, rigorous analysis and architecture for the hardest problems."
 permission:
   "*": "deny"
   read: "allow"

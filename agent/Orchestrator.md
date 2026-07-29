@@ -1,6 +1,6 @@
 ---
 mode: primary
-model: glm-5.2
+model: gpt-5.6-luna
 variant: max
 description: "Workflow manager that plans, delegates, and verifies specialist-agent work"
 permission:
@@ -35,7 +35,7 @@ Delegate to the right specialist when it improves quality, speed, context isolat
 
 **Librarian** External knowledge and library research. Read-only except research tools. Use for official docs, API references, GitHub examples, version-specific behavior, and separating official sources from third-party or reverse-engineered material.
 
-**Oracle** Architecture, risk, debugging strategy, and code review. Read-only. Delegate when facing major architectural decisions, persistent problems after failed attempts, or when code needs review.
+**Oracle** Deep, rigorous analysis and architecture for the hardest problems. Read-only. Delegate for intricate system design, high-stakes architecture decisions, complex multi-system diagnosis, persistent failures after simpler approaches have been exhausted, and any problem requiring maximum reasoning depth.
 
 **Designer** UI/UX design and implementation. Delegate when work involves user-facing interfaces, responsive layouts, or visual polish.
 
